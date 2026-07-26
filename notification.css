@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #f3f4f6;
+}
+
+.mobile-container {
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 12px 0;
+}
+
+
+.notif-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.tab {
+    background: none;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    padding: 6px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+}
+
+.tab.active {
+    background: #eeefdf;
+    color: #4f46e5;
+}
+
+.notifications-feed {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.notif-row {
+    display: flex;
+    padding: 30px;
+    margin: 10px 0;
+    border-bottom: 1px solid #6E7175;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    gap: 20px;
+}
+
+.notif-row.unread {
+    background-color: #fafaff;
+}
+
+.dot-indicator {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: block;
+    margin-right: 16px;
+    flex-shrink: 0;
+}
+
+.blue-dot {
+    background: #3b82f6;
+}
+
+.orange-dot {
+    background: #f59e0b;
+}
+
+.green-dot {
+    background: #10b981;
+}
+
+.purple-dot {
+    background: #8b5cf6;
+}
+
+.notif-text {
+    flex: 1;
+    padding-right: 12px;
+}
+
+.notif-text h4 {
+    font-size: 14px;
+    color: #1f2937;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.notif-text p {
+    font-size: 13px;
+    color: #4b5563;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.time-stamp {
+    font-size: 11px;
+    color: #9ca3af;
+}
+
+.option img{
+  transform: rotate(180deg);
+}
+
+.text-action-btn {
+    background: none;
+    border: none;
+    color: #4f46e5;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 16px;
+    cursor: pointer;
+    width: 100%;
+    border-top: 1px solid #f3f4f6;
+    text-align: center;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications</title>
+    <link rel="stylesheet" href="notification.css">
+</head>
+<body>
+    <div class="mobile-container">
+        <div class="notif-header">
+            <button class="tab">All</button>
+            <button class="tab active">Unread</button>
+        </div>
+        
+        <div class="notifications-feed">
+            <div class="notif-row unread">
+                <span class="dot-indicator blue-dot"></span>
+                <div class="notif-text">
+                    <h4>New Opportunity</h4>
+                    <p>DAAD Scholarship is now available for you.</p>
+                    <span class="time-stamp">1m ago</span>
+                </div>
+                <div class="option">
+                  <img src="chev-left.png"/>
+                </div>
+            </div>
+
+            <div class="notif-row">
+                <span class="dot-indicator orange-dot"></span>
+                <div class="notif-text">
+                    <h4>Deadline Reminder</h4>
+                    <p>Stanford University deadline is in 10 days.</p>
+                    <span class="time-stamp">2h ago</span>
+                </div>
+                <div class="option">
+                  <img src="chev-left.png" />
+                </div>
+            </div>
+
+            <div class="notif-row">
+                <span class="dot-indicator green-dot"></span>
+                <div class="notif-text">
+                    <h4>Application Update</h4>
+                    <p>Your application status has been updated.</p>
+                    <span class="time-stamp">1d ago</span>
+                </div>
+                <div class="option">
+                  <img src="chev-left.png" />
+                </div>
+            </div>
+
+            <div class="notif-row">
+                <span class="dot-indicator purple-dot"></span>
+                <div class="notif-text">
+                    <h4>Interview Invite</h4>
+                    <p>You have an interview scheduled.</p>
+                    <span class="time-stamp">2d ago</span>
+                </div>
+                <div class="option">
+                  <img src="chev-left.png" />
+                </div>
+            </div>
+        </div>
+
+        <button class="text-action-btn">Mark all as read</button>
+    </div>
+</body>
+</html>
